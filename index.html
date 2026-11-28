@@ -7,7 +7,7 @@
 <meta name="description" content="Shlok Raval, robotics. The full site lives at shlocked.in.">
 <link rel="icon" type="image/png" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>{let t=null;try{t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||"dark"}</script>
 <style>
 /* Same colours, logo, D. and theme switch as shlocked.in; everything else stripped away. */
 :root {
